@@ -140,6 +140,7 @@ Status as of Saturday, 14 November 2026.
 - 29 Nov 02:02 UTC. Nothing new; checkpoint only. P(campaign): 0.02%, 0.14%, 0.9%. P(at least one attack): 25%, 52%, 80%.
 - 29 Nov 04:02 UTC. Nothing new; checkpoint only. P(campaign): 0.02%, 0.14%, 0.9%. P(at least one attack): 25%, 52%, 80%.
 - 29 Nov 06:02 UTC. Nothing new. Bookkeeping: United's own figure for 16 Nov is 'about 30 minutes' against the AP's hour and a half; left counted. P(campaign): 0.02%, 0.14%, 0.9%. P(at least one attack): 25%, 52%, 80%.
+- 29 Nov 08:02 UTC. Nothing new; checkpoint only. P(campaign): 0.02%, 0.13%, 0.9%. P(at least one attack): 25%, 52%, 80%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
