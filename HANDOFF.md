@@ -144,6 +144,7 @@ Status as of Saturday, 14 November 2026.
 - 29 Nov 10:02 UTC. Nothing new; checkpoint only. P(campaign): 0.02%, 0.13%, 0.9%. P(at least one attack): 25%, 52%, 80%.
 - 29 Nov 12:02 UTC. Nothing new; checkpoint only. P(campaign): 0.02%, 0.13%, 0.9%. P(at least one attack): 25%, 52%, 80%.
 - 29 Nov 14:02 UTC. Nothing new; checkpoint only (thin search). P(campaign): 0.02%, 0.13%, 0.8%. P(at least one attack): 25%, 52%, 80%.
+- 29 Nov 16:02 UTC. No outage. Logged late: Bessent on Face the Nation, 'the patches may cause a glitch' (context). Lead: The Hill lists NSA and Homeland Security among 'reported hacks', which this log does not have; checked: the Homeland Security item is a staff-data leak of about 30 Oct, before the window. P(campaign): 0.02%, 0.13%, 0.8%. P(at least one attack): 25%, 52%, 80%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
