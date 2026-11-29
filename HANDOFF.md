@@ -136,6 +136,7 @@ Status as of Saturday, 14 November 2026.
 - 28 Nov 18:01 UTC. Nothing new; checkpoint only. P(campaign): 0.02%, 0.14%, 0.9%. P(at least one attack): 25%, 52%, 80%.
 - 28 Nov 20:02 UTC. No panel outage. Air Force breach: NBC has its own official source; Pentagon says systems are secure; discovery date disputed. Off panel: College Board took its aid application offline after a hack; Britain's benefits department confirms a cyber attack (context). P(campaign): 0.02%, 0.14%, 0.9%. P(at least one attack): 25%, 52%, 80%.
 - 28 Nov 22:02 UTC. No panel outage. Allstate may be back (login screen returned early Saturday, per one report; another disagrees): context, lead. P(campaign): 0.02%, 0.14%, 0.9%. P(at least one attack): 25%, 52%, 80%.
+- 29 Nov 00:02 UTC. Nothing new; checkpoint only. P(campaign): 0.02%, 0.14%, 0.9%. P(at least one attack): 25%, 52%, 80%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
