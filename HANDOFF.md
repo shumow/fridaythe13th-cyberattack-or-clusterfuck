@@ -148,6 +148,7 @@ Status as of Saturday, 14 November 2026.
 - 29 Nov 18:02 UTC. No American outage. Abroad (context): Pacific Blue Cross in Canada offline after a cyber incident; Britain's benefits outage past 48 hours. P(campaign): 0.02%, 0.13%, 0.8%. P(at least one attack): 25%, 52%, 80%.
 - 29 Nov 20:02 UTC. Air Force breach now ACKNOWLEDGED: White House says it did not affect critical operations, a Pentagon official calls it a 'minor nuisance'; NSC investigating. Confirms an intrusion, denies an outage: stays context, not an event. P(campaign): 0.02%, 0.13%, 0.8%. P(at least one attack): 25%, 52%, 80%.
 - 29 Nov 22:02 UTC. Nothing new; checkpoint only. P(campaign): 0.02%, 0.13%, 0.8%. P(at least one attack): 25%, 52%, 80%.
+- 30 Nov 00:02 UTC. No outage. Lead only: one aggregator says the Air Force issued its own assessment on 29 Nov (flaw found and fixed); unverified. P(campaign): 0.02%, 0.13%, 0.8%. P(at least one attack): 25%, 52%, 80%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
