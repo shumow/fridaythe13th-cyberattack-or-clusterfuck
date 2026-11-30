@@ -155,6 +155,7 @@ Status as of Saturday, 14 November 2026.
 - 30 Nov 08:02 UTC. Nothing new; checkpoint only. P(campaign): 0.02%, 0.12%, 0.8%. P(at least one attack): 25%, 52%, 80%.
 - 30 Nov 10:02 UTC. Nothing new; checkpoint only. P(campaign): 0.02%, 0.12%, 0.8%. P(at least one attack): 25%, 52%, 80%.
 - 30 Nov 12:02 UTC. No outage. Date to watch: House Oversight subcommittee hearing on AI-enabled cyber incidents, Wed 2 Dec (context). P(campaign): 0.02%, 0.12%, 0.8%. P(at least one attack): 25%, 52%, 80%.
+- 30 Nov 14:02 UTC. No American outage. Off panel: HSBC app trouble in Britain on Cyber Monday, small (context). P(campaign): 0.02%, 0.12%, 0.8%. P(at least one attack): 25%, 52%, 80%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
