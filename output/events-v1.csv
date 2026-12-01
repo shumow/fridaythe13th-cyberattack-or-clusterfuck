@@ -1,9 +1,9 @@
 # model v1 sha256 44108dc99cc701eadc2608ee8d0912496ac31638c6d869dd0f8021513a9bcfca
 event_id,org,class,tier,p_real,account_rung,quiet_days,share_stays_wrong_given_attack,p_attack_calm,p_attack_middle,p_attack_suspicious,p_attack_middle_no_campaign,p_premature_middle,p_stays_wrong_middle
-ms365-nov12,Microsoft,cloud_saas,A,0.995,rca_final,18.7396,0.985991,0.00121837,0.00386192,0.0133876,0.00371091,5.41004e-05,0.00380782
-faa-ground-stop,FAA,aviation_system,A,0.995,mechanism_named,17.5472,0.937826,0.00222273,0.0069839,0.0230162,0.00654679,0.00043422,0.00654968
-chase-nov16,JPMorgan Chase,bank,A,0.995,mechanism_named,14.7931,0.829601,0.00315438,0.00984417,0.0322615,0.00941877,0.00167743,0.00816673
-united-nov16,United Airlines,airline_ops,B,0.995,denial_generic,14.5222,0.69664,0.00209766,0.00658785,0.0219099,0.00625777,0.00199849,0.00458935
-nsanet-nov17,NSA,federal_classified,C,0.995,mechanism_named,13.9181,0.989599,0.0116401,0.0356415,0.112211,0.0350235,0.000370691,0.0352708
-delta-nov22,Delta Air Lines,airline_ops,B,0.995,denial_generic,8.88611,0.469136,0.00317006,0.00989227,0.0324127,0.00946565,0.00525145,0.00464082
-fincen-nov24,Treasury (Financial Crimes Enforcement Network),federal_civil,B,0.995,none,6.45972,0.3,0.232675,0.481849,0.749631,0.481283,0.337295,0.144555
+ms365-nov12,Microsoft,cloud_saas,A,0.995,rca_final,18.8229,0.986185,0.00121443,0.00383526,0.0132081,0.00370899,5.29841e-05,0.00378228
+faa-ground-stop,FAA,aviation_system,A,0.995,rca_preliminary,17.6306,0.976074,0.0014242,0.00448159,0.0148499,0.00420205,0.000107227,0.00437437
+chase-nov16,JPMorgan Chase,bank,A,0.995,mechanism_named,14.8764,0.831588,0.00313678,0.00975163,0.0317468,0.00939349,0.00164229,0.00810934
+united-nov16,United Airlines,airline_ops,B,0.995,denial_generic,14.6056,0.699615,0.002081,0.0065061,0.0214695,0.00622933,0.00195433,0.00455177
+nsanet-nov17,NSA,federal_classified,C,0.995,mechanism_named,14.0014,0.989744,0.0116215,0.0355314,0.111595,0.0350077,0.000364417,0.035167
+delta-nov22,Delta Air Lines,airline_ops,B,0.995,denial_generic,8.96944,0.472654,0.00313657,0.009751,0.0317448,0.00939288,0.00514215,0.00460885
+fincen-nov24,Treasury (Financial Crimes Enforcement Network),federal_civil,B,0.995,none,6.54306,0.3,0.232658,0.481768,0.749382,0.481283,0.337237,0.14453
