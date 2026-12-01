@@ -167,6 +167,7 @@ Status as of Saturday, 14 November 2026.
 - 1 Dec 08:02 UTC. No outage. Lead resolved: the 'black-level cyberattack plan' is the 2016 response plan recirculated, not a new one (news-wave context). P(campaign): 0.02%, 0.11%, 0.7%. P(at least one attack): 25%, 52%, 80%.
 - 1 Dec 10:02 UTC. No panel outage. Base-rate item for version 2: incident-response firms report breaches up 30% to 100% in November (context). Allstate: over a week, partial restoration, no cause. P(campaign): 0.02%, 0.11%, 0.7%. P(at least one attack): 25%, 52%, 80%.
 - 1 Dec 12:02 UTC. FAA GROUND STOP: L3Harris, the contractor, says its investigation found two incompatible router types, made worse by the fibre upgrade; fix requested from the maker. Scored rca_preliminary (a judgment; not the FAA's own report). Ground stop's attack chance, middle: 0.7% to 0.4%. Bedford testifies 2 Dec. P(campaign): 0.01%, 0.10%, 0.6%. P(at least one attack): 25%, 51%, 80%.
+- 1 Dec 14:02 UTC. No outage. Date fix: Bedford testifies TODAY (1 Dec), not 2 Dec. Maker's line: the device 'functioned as it was configured by the installer' (context). P(campaign): 0.01%, 0.10%, 0.6%. P(at least one attack): 25%, 51%, 80%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
