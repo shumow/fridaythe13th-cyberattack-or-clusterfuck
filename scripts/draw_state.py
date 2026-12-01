@@ -70,7 +70,7 @@ box(40, 100, 1240, 104, "One campaign behind several of them?",
      f"suspicious {pct(last['p_campaign_suspicious'])}"], stroke=GREY, dash="2 5", tsize=18)
 
 E = [("ms365-nov12", "Microsoft 365", "12 to 13 Nov", ["own gateway software;", "final report out"]),
-     ("faa-ground-stop", "FAA ground stop", "13 Nov", ["router mismatch, says", "contractor's finding"]),
+     ("faa-ground-stop", "FAA ground stop", "13 Nov", ["bad router install on a", "faulty line, FAA testifies"]),
      ("chase-nov16", "Chase", "16 Nov", ["software bug, says Chase;", "vendor attack \"separate\""]),
      ("united-nov16", "United Airlines", "16 Nov", ["weight system; no cause;", "\"no indication\""]),
      ("nsanet-nov17", "NSA Net", "17 Nov", ["patching, say the NSA", "and the director"]),

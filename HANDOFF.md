@@ -169,6 +169,7 @@ Status as of Saturday, 14 November 2026.
 - 1 Dec 12:02 UTC. FAA GROUND STOP: L3Harris, the contractor, says its investigation found two incompatible router types, made worse by the fibre upgrade; fix requested from the maker. Scored rca_preliminary (a judgment; not the FAA's own report). Ground stop's attack chance, middle: 0.7% to 0.4%. Bedford testifies 2 Dec. P(campaign): 0.01%, 0.10%, 0.6%. P(at least one attack): 25%, 51%, 80%.
 - 1 Dec 14:02 UTC. No outage. Date fix: Bedford testifies TODAY (1 Dec), not 2 Dec. Maker's line: the device 'functioned as it was configured by the installer' (context). P(campaign): 0.01%, 0.10%, 0.6%. P(at least one attack): 25%, 51%, 80%.
 - 1 Dec 16:02 UTC. Nothing new. Bedford's hearing is under way; written testimony adds nothing on the cause; spoken answers not yet reported. P(campaign): 0.01%, 0.10%, 0.6%. P(at least one attack): 25%, 51%, 80%.
+- 1 Dec 18:02 UTC. FAA'S OWN ACCOUNT: Bedford testifies that a contractor's technician forced a new router onto a faulty primary line; 'bad installation'. Differs from L3Harris's 'incompatible routers' of the day before. Scored rca_preliminary (no extra effect: same rung as row 294); final or not is for Dan. P(campaign): 0.01%, 0.10%, 0.6%. P(at least one attack): 25%, 51%, 80%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
