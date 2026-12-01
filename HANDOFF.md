@@ -160,6 +160,7 @@ Status as of Saturday, 14 November 2026.
 - 30 Nov 18:01 UTC. Nothing new; checkpoint only. P(campaign): 0.02%, 0.12%, 0.8%. P(at least one attack): 25%, 52%, 80%.
 - 30 Nov 20:02 UTC. Nothing new; checkpoint only. P(campaign): 0.02%, 0.12%, 0.8%. P(at least one attack): 25%, 52%, 80%.
 - 30 Nov 22:02 UTC. Nothing new; checkpoint only. P(campaign): 0.02%, 0.12%, 0.8%. P(at least one attack): 25%, 52%, 80%.
+- 1 Dec 00:02 UTC. Nothing new; checkpoint only. P(campaign): 0.02%, 0.12%, 0.7%. P(at least one attack): 25%, 52%, 80%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
