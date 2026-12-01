@@ -164,6 +164,7 @@ Status as of Saturday, 14 November 2026.
 - 1 Dec 02:01 UTC. Nothing new; checkpoint only. P(campaign): 0.02%, 0.12%, 0.7%. P(at least one attack): 25%, 52%, 80%.
 - 1 Dec 04:02 UTC. No outage. Logged late: questions over the FAA's SMART AI tool, rolled out days before the ground stop; FAA and vendor both deny a link (context). Watch: FAA and DOT testimony 1 to 2 Dec. P(campaign): 0.02%, 0.11%, 0.7%. P(at least one attack): 25%, 52%, 80%.
 - 1 Dec 06:01 UTC. Nothing new; checkpoint only. Lead (weak sources): a reported federal emergency plan for a catastrophic cyberattack. P(campaign): 0.02%, 0.11%, 0.7%. P(at least one attack): 25%, 52%, 80%.
+- 1 Dec 08:02 UTC. No outage. Lead resolved: the 'black-level cyberattack plan' is the 2016 response plan recirculated, not a new one (news-wave context). P(campaign): 0.02%, 0.11%, 0.7%. P(at least one attack): 25%, 52%, 80%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
