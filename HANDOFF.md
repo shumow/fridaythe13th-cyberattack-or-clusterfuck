@@ -179,6 +179,7 @@ Status as of Saturday, 14 November 2026.
 - 2 Dec 08:02 UTC. No new outage. FinCEN lead: a journalist's source says it is still out and manual filing and a law-enforcement portal are now affected too, with no word from FinCEN (context, unverified). P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 79%.
 - 2 Dec 10:02 UTC. Nothing new; checkpoint only. FinCEN lead not confirmed by any official or dated report. P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 79%.
 - 2 Dec 12:02 UTC. Nothing confirmed; checkpoint only. P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 79%.
+- 2 Dec 14:02 UTC. Nothing new; checkpoint only. P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 79%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
