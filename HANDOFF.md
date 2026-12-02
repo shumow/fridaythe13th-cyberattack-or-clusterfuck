@@ -182,6 +182,7 @@ Status as of Saturday, 14 November 2026.
 - 2 Dec 14:02 UTC. Nothing new; checkpoint only. P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 79%.
 - 2 Dec 16:02 UTC. No outage. FAA: one source says 'no root cause determination' yet; maker repeats 'working as configured'; all accounts benign (context). Duffy testifies to a Senate subcommittee today. P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 79%.
 - 2 Dec 18:02 UTC. No outage. Duffy to the Senate: poor installation and configuration, matching Bedford; and L3Harris has refused to turn over logs (context; nothing scored, cause stays benign). P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 79%.
+- 2 Dec 20:02 UTC. No outage. House Oversight AI-cyber hearing held: policy only, nothing on the outages, nothing to score (context). No L3Harris reply on the logs. P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 79%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
