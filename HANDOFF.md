@@ -175,6 +175,7 @@ Status as of Saturday, 14 November 2026.
 - 2 Dec 00:02 UTC. No outage. FAA: 'preliminary root cause' is the administrator's own phrase; FAA has not been able to interview the technician; L3Harris declines comment (context). House Oversight AI-cyber hearing is today. P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 80%.
 - 2 Dec 02:02 UTC. No outage. For version 2's October window: Google Cloud's London region was down nearly eight hours on 20 Oct (power event; context, before window). P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 79%.
 - 2 Dec 04:02 UTC. No outage. CISA on the record (1 Dec): 'numerous incidents' of AI-framework attacks on government and critical-infrastructure systems as of November; names no victim, ties to no outage (context; for version 2 priors). House Oversight hearing 18:00 UTC today. P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 79%.
+- 2 Dec 06:02 UTC. Nothing new; checkpoint only. Lead: Akamai's status page shows degraded HTTP/3 delivery since 30 Nov, fix in progress; no coverage, not an event. P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 79%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
