@@ -173,6 +173,7 @@ Status as of Saturday, 14 November 2026.
 - 1 Dec 20:02 UTC. No outage. Bedford's account corroborated (ABC, AP); FAA's preliminary root-cause analysis 'still under review', so the preliminary scoring stands (context). P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 80%.
 - 1 Dec 22:02 UTC. No panel outage. Context: Fortune runs an expert saying the outages are 'not simply a coincidence' (shared cause: AI-era patching, not attack); Canada's prime minister confirms a government breach by AI-enabled hackers; Allstate in its second week. P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 80%.
 - 2 Dec 00:02 UTC. No outage. FAA: 'preliminary root cause' is the administrator's own phrase; FAA has not been able to interview the technician; L3Harris declines comment (context). House Oversight AI-cyber hearing is today. P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 80%.
+- 2 Dec 02:02 UTC. No outage. For version 2's October window: Google Cloud's London region was down nearly eight hours on 20 Oct (power event; context, before window). P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 79%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
