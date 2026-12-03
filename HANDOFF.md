@@ -190,6 +190,7 @@ Status as of Saturday, 14 November 2026.
 - 3 Dec 06:02 UTC. Nothing new; checkpoint only (thin search). P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 79%.
 - 3 Dec 08:02 UTC. No outage. FAA log dispute narrows: L3Harris says officials have viewed the logs at its headquarters since 14 Nov; Duffy wants them handed over. IG asked about contract breaches and false claims (context). P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 79%.
 - 3 Dec 10:02 UTC. No panel outage. Off panel (context): Cook County's court outage now called ransomware, nine days in; the European Commission's internal systems largely down today; cloud provider Shadow offline after an 'AI agent' attack. P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 79%.
+- 3 Dec 12:02 UTC. No outage. Duffy also admitted the FAA 'still doesn't definitively know' the cause and fell short on contractor oversight (context); keeps the FAA scoring at preliminary. P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 79%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
