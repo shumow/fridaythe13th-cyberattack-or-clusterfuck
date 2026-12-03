@@ -193,6 +193,7 @@ Status as of Saturday, 14 November 2026.
 - 3 Dec 12:02 UTC. No outage. Duffy also admitted the FAA 'still doesn't definitively know' the cause and fell short on contractor oversight (context); keeps the FAA scoring at preliminary. P(campaign): 0.01%, 0.09%, 0.6%. P(at least one attack): 25%, 51%, 79%.
 - 3 Dec 14:03 UTC. CANDIDATE: Wells Fargo (panel) had about 1h45 of login and transfer failures on 2 Dec from 16:45 UTC, by user reports; no bank statement and no listed national outlet yet, so NOT counted. Window for national coverage closes about 16:45 UTC on 4 Dec. P(campaign): 0.01%, 0.09%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 3 Dec 16:02 UTC. Wells Fargo candidate: the bank DENIES any access problem; a hacktivist group CLAIMS a denial-of-service attack (unverified). No listed national outlet, so still NOT counted and the claim is logged as context, not scored. Window closes about 16:45 UTC 4 Dec. P(campaign): 0.01%, 0.09%, 0.5%. P(at least one attack): 25%, 51%, 79%.
+- 3 Dec 18:02 UTC. Wells Fargo candidate: claimant is Dark Storm Team; its claim came about half an hour AFTER user reports began (weak evidence of cause). Bank still denies; no listed outlet; not counted (context). P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
