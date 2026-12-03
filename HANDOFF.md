@@ -195,6 +195,7 @@ Status as of Saturday, 14 November 2026.
 - 3 Dec 16:02 UTC. Wells Fargo candidate: the bank DENIES any access problem; a hacktivist group CLAIMS a denial-of-service attack (unverified). No listed national outlet, so still NOT counted and the claim is logged as context, not scored. Window closes about 16:45 UTC 4 Dec. P(campaign): 0.01%, 0.09%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 3 Dec 18:02 UTC. Wells Fargo candidate: claimant is Dark Storm Team; its claim came about half an hour AFTER user reports began (weak evidence of cause). Bank still denies; no listed outlet; not counted (context). P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 3 Dec 20:02 UTC. Nothing new; checkpoint only. Wells Fargo candidate still without a listed outlet. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
+- 3 Dec 22:03 UTC. Nothing new; checkpoint only. Wells Fargo: still no listed outlet; one report says the public site stayed up during the complaints. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
