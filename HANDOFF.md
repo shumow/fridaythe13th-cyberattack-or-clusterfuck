@@ -198,6 +198,7 @@ Status as of Saturday, 14 November 2026.
 - 3 Dec 22:03 UTC. Nothing new; checkpoint only. Wells Fargo: still no listed outlet; one report says the public site stayed up during the complaints. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 4 Dec 00:02 UTC. NEW, UNCOUNTED: Delta confirms a second technology outage, early 3 Dec, about 30 delayed flights, 'brief', no cause or duration; Fox carried it. Not counted because 30 minutes is not established (O'Hare precedent); a duration report would count it as the eighth event. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 4 Dec 02:02 UTC. Delta 3 Dec: no duration found anywhere ('brief', 'a small number' of flights); accounts differ on a ground stop; stays uncounted (context). P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
+- 4 Dec 04:02 UTC. Nothing new; checkpoint only. FinCEN: no restoration or attribution found. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
