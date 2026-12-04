@@ -200,6 +200,7 @@ Status as of Saturday, 14 November 2026.
 - 4 Dec 02:02 UTC. Delta 3 Dec: no duration found anywhere ('brief', 'a small number' of flights); accounts differ on a ground stop; stays uncounted (context). P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 4 Dec 04:02 UTC. Nothing new; checkpoint only. FinCEN: no restoration or attribution found. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 4 Dec 06:02 UTC. Nothing new; checkpoint only. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
+- 4 Dec 08:02 UTC. Nothing new; checkpoint only. Wells Fargo: about nine hours left on the 48-hour test, still no listed outlet. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
