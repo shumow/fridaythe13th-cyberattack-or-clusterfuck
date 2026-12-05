@@ -208,6 +208,7 @@ Status as of Saturday, 14 November 2026.
 - 4 Dec 18:02 UTC. Wells Fargo 2 December candidate closed uncounted: 48 hours passed with no listed outlet. One lead: a Delta 'global technology issue' statement a summary dates to 6 October (before the window, unverified). No outage today. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 4 Dec 20:02 UTC. Nothing new; checkpoint only. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 4 Dec 22:01 UTC. Nothing new; checkpoint only. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
+- 5 Dec 00:01 UTC. Nothing new; checkpoint only (two unscored details on Microsoft's November outage). P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
