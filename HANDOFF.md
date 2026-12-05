@@ -217,6 +217,7 @@ Status as of Saturday, 14 November 2026.
 - 5 Dec 12:01 UTC. Nothing new; checkpoint only. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 5 Dec 14:01 UTC. Nothing new; checkpoint only. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 5 Dec 16:02 UTC. Nothing new; checkpoint only. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
+- 5 Dec 18:02 UTC. No counted event. One lead: a customer status page blames a 24-hour disruption from 1 December on Oracle; no Oracle statement or national coverage, so context only. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
