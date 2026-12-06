@@ -226,6 +226,7 @@ Status as of Saturday, 14 November 2026.
 - 6 Dec 06:01 UTC. Nothing new; checkpoint only. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 6 Dec 08:02 UTC. Nothing new; checkpoint only. Delta has not disclosed the length of its 3 December outage, so it stays uncounted. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 6 Dec 10:01 UTC. Nothing new; checkpoint only. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
+- 6 Dec 12:02 UTC. Nothing new; checkpoint only. One summary claimed the FAA page now answers 'cyberattack? Yes'; a faa.gov-only search says 'no indication', so treated as a summary error (page not readable from here; worth a human look). P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
