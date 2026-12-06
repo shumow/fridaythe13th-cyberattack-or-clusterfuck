@@ -231,6 +231,7 @@ Status as of Saturday, 14 November 2026.
 - 6 Dec 16:02 UTC. No counted event. The FAA 'Yes' lead is resolved as a summary artefact: a newspaper reprint of the FAA text says 'no indication that this was a cyberattack'. P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 6 Dec 18:01 UTC. Nothing new; checkpoint only (background noted: July 2026 attack on Minnesota water systems, for v2 priors). P(campaign): 0.01%, 0.08%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 6 Dec 20:02 UTC. Nothing new; checkpoint only. P(campaign): 0.01%, 0.07%, 0.5%. P(at least one attack): 25%, 51%, 79%.
+- 6 Dec 22:02 UTC. Nothing new; checkpoint only. P(campaign): 0.01%, 0.07%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
