@@ -238,6 +238,7 @@ Status as of Saturday, 14 November 2026.
 - 7 Dec 06:02 UTC. No counted event. Two Oracle leads as context: the 1 December power fault placed in Ashburn, and a London-region network outage on 15 November (ThousandEyes). United still gives no cause. P(campaign): 0.01%, 0.07%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 7 Dec 08:03 UTC. Nothing new: no outage for 7 December so far, no new statement on any logged event. P(campaign): 0.01%, 0.07%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 7 Dec 10:01 UTC. No counted event, no outage for 7 December so far. One news-wave context row: Thompson and Waller remarks (row 403). P(campaign): 0.01%, 0.07%, 0.5%. P(at least one attack): 25%, 51%, 79%.
+- 7 Dec 12:02 UTC. Nothing new: no outage for 7 December so far, FAA root cause still under investigation. P(campaign): 0.01%, 0.07%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
