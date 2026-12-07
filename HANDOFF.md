@@ -235,6 +235,7 @@ Status as of Saturday, 14 November 2026.
 - 7 Dec 00:02 UTC. Nothing new; checkpoint only. P(campaign): 0.01%, 0.07%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 7 Dec 02:01 UTC. No counted event. One lead: a Times source is cited saying NSA Net was unstable for weeks before 17 November (second-hand, unscored). P(campaign): 0.01%, 0.07%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 7 Dec 04:02 UTC. No counted event. The NSA Net 'unstable for weeks' lead now has two agreeing anonymous accounts (Times; a second outlet); context only. P(campaign): 0.01%, 0.07%, 0.5%. P(at least one attack): 25%, 51%, 79%.
+- 7 Dec 06:02 UTC. No counted event. Two Oracle leads as context: the 1 December power fault placed in Ashburn, and a London-region network outage on 15 November (ThousandEyes). United still gives no cause. P(campaign): 0.01%, 0.07%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
