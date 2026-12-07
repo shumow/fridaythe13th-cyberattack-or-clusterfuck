@@ -233,6 +233,7 @@ Status as of Saturday, 14 November 2026.
 - 6 Dec 20:02 UTC. Nothing new; checkpoint only. P(campaign): 0.01%, 0.07%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 6 Dec 22:02 UTC. Nothing new; checkpoint only. P(campaign): 0.01%, 0.07%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 - 7 Dec 00:02 UTC. Nothing new; checkpoint only. P(campaign): 0.01%, 0.07%, 0.5%. P(at least one attack): 25%, 51%, 79%.
+- 7 Dec 02:01 UTC. No counted event. One lead: a Times source is cited saying NSA Net was unstable for weeks before 17 November (second-hand, unscored). P(campaign): 0.01%, 0.07%, 0.5%. P(at least one attack): 25%, 51%, 79%.
 
 ## Task waiting for a Claude Code session (written 17 November 2026, 16:50 Pacific)
 
